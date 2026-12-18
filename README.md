@@ -55,8 +55,8 @@
 ### Instalación
 
 ```bash
-git clone https://github.com/zereth070-art/nexus-Disenio.git
-cd nexus-Disenio
+git clone https://github.com/Zereth013/proyecto-disenio.git
+cd proyecto-disenio
 npm install
 ```
 
@@ -86,7 +86,7 @@ Abre `src/html/index.html` en el navegador. Los enlaces son relativos, así que 
 ## 📁 Estructura del proyecto
 
 ```text
-nexus-Disenio/
+proyecto-disenio/
 ├── src/
 │   ├── html/                 # Páginas del sitio
 │   ├── css/
