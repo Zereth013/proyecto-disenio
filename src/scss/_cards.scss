@@ -1,0 +1,98 @@
+﻿@use "mixins" as m;
+
+// Tarjetas de juego (BEM: game-card)
+
+.game-card {
+  @include m.card-hover;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  &__title {
+    color: var(--bs-body-color);
+  }
+
+  &__meta {
+    color: var(--bs-secondary-color);
+  }
+
+  &__cover {
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+  }
+}
+
+// Portadas genéricas
+.card-img-top {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+}
+
+// Carrusel de capturas dentro de la tarjeta
+.card-img-carousel {
+  .carousel-inner,
+  .carousel-item {
+    aspect-ratio: 3 / 4;
+  }
+
+  .carousel-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 15%;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .carousel-indicators {
+    margin-bottom: 0.5rem;
+  }
+
+  .carousel-indicators [data-bs-target] {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+
+  &:hover .carousel-control-prev,
+  &:hover .carousel-control-next,
+  &:focus-within .carousel-control-prev,
+  &:focus-within .carousel-control-next {
+    opacity: 0.9;
+  }
+}
+
+.card {
+  @include m.card-hover;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+
+  [data-bs-theme="light"] & {
+    border-color: rgba(36, 0, 70, 0.15);
+  }
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.card-title {
+  margin-bottom: 0;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.card-subtitle,
+.card-text {
+  overflow-wrap: break-word;
+}

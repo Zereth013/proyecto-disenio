@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+
+# Build / compilados
+*.css.map
+scss/*.css.map
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+
+# Vídeos grandes (exceden el límite de 100 MB de GitHub)
+*.mkv
+
+# Capturas temporales de Playwright
+test-results/
+playwright-report/

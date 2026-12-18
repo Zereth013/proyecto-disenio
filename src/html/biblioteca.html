@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexus - Tu biblioteca de videojuegos">
+    <title>Nexus | Mi biblioteca</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="../media/images/favicon.png">
+    <link rel="stylesheet" href="../css/miestilo.css">
+</head>
+
+<body>
+    <a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+
+    <header class="border-bottom py-3">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <a href="./index.html" class="logo d-flex align-items-center gap-2 text-decoration-none">
+                <picture>
+                    <source type="image/webp" srcset="../media/images/logo-nexus-44.webp 1x, ../media/images/logo-nexus-88.webp 2x" sizes="44px">
+                    <img src="../media/images/logo-nexus-44.png" srcset="../media/images/logo-nexus-44.png 1x, ../media/images/logo-nexus-88.png 2x" sizes="44px" alt="Logo de Nexus" width="44" height="44" class="logo-img" loading="eager" decoding="async">
+                </picture>
+                <span class="h4 mb-0 fw-semibold text-body">Nexus</span>
+            </a>
+            <button id="theme-toggle" class="btn btn-outline-secondary btn-sm theme-toggle" type="button" aria-pressed="true" aria-label="Cambiar tema claro/oscuro">Tema</button>
+            <nav aria-label="Navegación principal">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./biblioteca.html">Biblioteca</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./descubrir.html">Descubrir</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./perfil.html">Perfil</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="./login.html">Acceder</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <div class="container py-5">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+                <h1 class="h3 mb-0">Mi biblioteca</h1>
+                <a href="./descubrir.html" class="btn btn-primary">+ Añadir juego</a>
+            </div>
+            <label for="search-input" class="form-label visually-hidden">Buscar en mi biblioteca</label>
+            <input id="search-input" type="search" class="form-control mb-4" placeholder="Buscar en mi biblioteca..." aria-label="Buscar juego en tu biblioteca">
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <article class="card h-100">
+                            <div id="carousel-biblioteca-ashen-crown" class="carousel slide card-img-carousel" data-bs-ride="false" aria-label="Capturas de Ashen Crown">
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carousel-biblioteca-ashen-crown" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Portada"></button>
+                                    <button type="button" data-bs-target="#carousel-biblioteca-ashen-crown" data-bs-slide-to="1" aria-label="Captura de gameplay 1"></button>
+                                    <button type="button" data-bs-target="#carousel-biblioteca-ashen-crown" data-bs-slide-to="2" aria-label="Captura de gameplay 2"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <picture>
+                                            <source type="image/webp"
+                                                srcset="../media/images/ashen-crown-cover-400.webp 400w, ../media/images/ashen-crown-cover-800.webp 800w"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img class="d-block w-100"
+                                                src="../media/images/ashen-crown-cover-800.jpg"
+                                                srcset="../media/images/ashen-crown-cover-400.jpg 400w, ../media/images/ashen-crown-cover-800.jpg 800w"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Portada del videojuego Ashen Crown, guerrero frente a un reino en ruinas"
+                                                width="800" height="1200" loading="lazy" decoding="async">
+                                        </picture>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <picture>
+                                            <source type="image/webp" srcset="../media/images/ashen-crown-ingame-1.webp 1x" sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img
+                                                class="d-block w-100"
+                                                src="../media/images/ashen-crown-ingame-1.jpg"
+                                                srcset="../media/images/ashen-crown-ingame-1.jpg 1x"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Captura de gameplay de Ashen Crown, combate en un reino en ruinas"
+                                                width="1024"
+                                                height="1536"
+                                                loading="lazy"
+                                                decoding="async">
+                                        </picture>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <picture>
+                                            <source type="image/webp" srcset="../media/images/ashen-crown-ingame-2.webp 1x" sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img
+                                                class="d-block w-100"
+                                                src="../media/images/ashen-crown-ingame-2.jpg"
+                                                srcset="../media/images/ashen-crown-ingame-2.jpg 1x"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Captura de gameplay de Ashen Crown, exploración de entorno oscuro"
+                                                width="1024"
+                                                height="1536"
+                                                loading="lazy"
+                                                decoding="async">
+                                        </picture>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-biblioteca-ashen-crown" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Anterior</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carousel-biblioteca-ashen-crown" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Siguiente</span>
+                                </button>
+                            </div>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Ashen Crown</h2>
+                            <p class="card-subtitle text-body-secondary mb-2">Acción RPG · Emberfall Studio · 2026</p>
+                            <p class="card-text small">Jugando · Valoración: 9/10</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#" class="btn btn-primary btn-sm" aria-label="Ver ficha de Ashen Crown">Ver ficha</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100">
+                            <div id="carousel-biblioteca-void-drifter" class="carousel slide card-img-carousel" data-bs-ride="false" aria-label="Capturas de Void Drifter">
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carousel-biblioteca-void-drifter" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Portada"></button>
+                                    <button type="button" data-bs-target="#carousel-biblioteca-void-drifter" data-bs-slide-to="1" aria-label="Captura de gameplay 1"></button>
+                                    <button type="button" data-bs-target="#carousel-biblioteca-void-drifter" data-bs-slide-to="2" aria-label="Captura de gameplay 2"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <picture>
+                                            <source type="image/webp"
+                                                srcset="../media/images/void-drifter-cover-400.webp 400w, ../media/images/void-drifter-cover-800.webp 800w"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img class="d-block w-100"
+                                                src="../media/images/void-drifter-cover-800.jpg"
+                                                srcset="../media/images/void-drifter-cover-400.jpg 400w, ../media/images/void-drifter-cover-800.jpg 800w"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Portada del videojuego Void Drifter, nave espacial explorando el vacío estelar"
+                                                width="800" height="1200" loading="lazy" decoding="async">
+                                        </picture>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <picture>
+                                            <source type="image/webp" srcset="../media/images/void-drifter-ingame-1.webp 1x" sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img
+                                                class="d-block w-100"
+                                                src="../media/images/void-drifter-ingame-1.jpg"
+                                                srcset="../media/images/void-drifter-ingame-1.jpg 1x"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Captura de gameplay de Void Drifter, navegación espacial en el vacío"
+                                                width="1024"
+                                                height="1536"
+                                                loading="lazy"
+                                                decoding="async">
+                                        </picture>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <picture>
+                                            <source type="image/webp" srcset="../media/images/void-drifter-ingame-2.webp 1x" sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img
+                                                class="d-block w-100"
+                                                src="../media/images/void-drifter-ingame-2.jpg"
+                                                srcset="../media/images/void-drifter-ingame-2.jpg 1x"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Captura de gameplay de Void Drifter, exploración de estación abandonada"
+                                                width="1024"
+                                                height="1536"
+                                                loading="lazy"
+                                                decoding="async">
+                                        </picture>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-biblioteca-void-drifter" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Anterior</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carousel-biblioteca-void-drifter" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Siguiente</span>
+                                </button>
+                            </div>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Void Drifter</h2>
+                            <p class="card-subtitle text-body-secondary mb-2">Aventura sci-fi · Black Orbit Games · 2025</p>
+                            <p class="card-text small">Pendiente · Sin valorar</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#" class="btn btn-primary btn-sm" aria-label="Ver ficha de Void Drifter">Ver ficha</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100">
+                            <div id="carousel-biblioteca-nightveil-protocol" class="carousel slide card-img-carousel" data-bs-ride="false" aria-label="Capturas de Nightveil Protocol">
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carousel-biblioteca-nightveil-protocol" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Portada"></button>
+                                    <button type="button" data-bs-target="#carousel-biblioteca-nightveil-protocol" data-bs-slide-to="1" aria-label="Captura de gameplay 1"></button>
+                                    <button type="button" data-bs-target="#carousel-biblioteca-nightveil-protocol" data-bs-slide-to="2" aria-label="Captura de gameplay 2"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <picture>
+                                            <source type="image/webp"
+                                                srcset="../media/images/nightveil-protocol-cover-400.webp 400w, ../media/images/nightveil-protocol-cover-800.webp 800w"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img class="d-block w-100"
+                                                src="../media/images/nightveil-protocol-cover-800.jpg"
+                                                srcset="../media/images/nightveil-protocol-cover-400.jpg 400w, ../media/images/nightveil-protocol-cover-800.jpg 800w"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Portada del videojuego Nightveil Protocol, agente encubierto en una ciudad nocturna"
+                                                width="800" height="1200" loading="lazy" decoding="async">
+                                        </picture>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <picture>
+                                            <source type="image/webp" srcset="../media/images/nightveil-protocol-ingame-1.webp 1x" sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img
+                                                class="d-block w-100"
+                                                src="../media/images/nightveil-protocol-ingame-1.jpg"
+                                                srcset="../media/images/nightveil-protocol-ingame-1.jpg 1x"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Captura de gameplay de Nightveil Protocol, infiltración sigilosa nocturna"
+                                                width="1024"
+                                                height="1536"
+                                                loading="lazy"
+                                                decoding="async">
+                                        </picture>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <picture>
+                                            <source type="image/webp" srcset="../media/images/nightveil-protocol-ingame-2.webp 1x" sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw">
+                                            <img
+                                                class="d-block w-100"
+                                                src="../media/images/nightveil-protocol-ingame-2.jpg"
+                                                srcset="../media/images/nightveil-protocol-ingame-2.jpg 1x"
+                                                sizes="(min-width: 992px) 33vw, (min-width: 576px) 50vw, 100vw"
+                                                alt="Captura de gameplay de Nightveil Protocol, misión táctica en entorno urbano"
+                                                width="1024"
+                                                height="1536"
+                                                loading="lazy"
+                                                decoding="async">
+                                        </picture>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carousel-biblioteca-nightveil-protocol" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Anterior</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carousel-biblioteca-nightveil-protocol" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Siguiente</span>
+                                </button>
+                            </div>
+                        <div class="card-body">
+                            <h2 class="card-title h5">Nightveil Protocol</h2>
+                            <p class="card-subtitle text-body-secondary mb-2">Sigilo táctico · HexaGrid Interactive · 2025</p>
+                            <p class="card-text small">Completado · Valoraci·n: 8/10</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#" class="btn btn-primary btn-sm" aria-label="Ver ficha de Nightveil Protocol">Ver ficha</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-top mt-5 py-4">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Nexus. Juega, valora, comparte.</p>
+            <nav aria-label="Enlaces del pie">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="./biblioteca.html">Biblioteca</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./descubrir.html">Descubrir</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./perfil.html">Perfil</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="./login.html">Acceder</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js" defer></script>
+</body>
+
+</html>

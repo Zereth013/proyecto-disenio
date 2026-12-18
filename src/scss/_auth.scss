@@ -1,0 +1,25 @@
+﻿// ==========================================================================
+// Formularios de acceso (login / registro)
+// ==========================================================================
+.auth-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  .nav-pills {
+    --bs-nav-pills-border-radius: var(--bs-border-radius-pill);
+  }
+
+  .form-control:focus,
+  .form-select:focus {
+    box-shadow: 0 0 0 0.25rem rgba(123, 44, 191, 0.25);
+  }
+
+  [data-bs-theme="light"] & {
+    border-color: rgba(36, 0, 70, 0.15);
+  }
+}
+
+.auth-form {
+  .form-label {
+    font-weight: 600;
+  }
+}

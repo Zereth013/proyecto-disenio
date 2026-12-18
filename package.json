@@ -1,0 +1,16 @@
+{
+  "name": "nexus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practica Nexus - Bootstrap personalizado con Sass",
+  "scripts": {
+    "sass": "sass --watch src/scss/miestilo.scss src/css/miestilo.css --load-path=node_modules --quiet-deps",
+    "sass:build": "sass src/scss/miestilo.scss src/css/miestilo.css --load-path=node_modules --quiet-deps --no-source-map",
+    "test:media": "node _scripts/test-media.mjs"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.8",
+    "playwright": "^1.66.1",
+    "sass": "^1.107.1"
+  }
+}

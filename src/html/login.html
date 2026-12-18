@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexus - Inicia sesión o crea tu cuenta">
+    <title>Nexus | Acceder</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="../media/images/favicon.png">
+    <link rel="stylesheet" href="../css/miestilo.css">
+</head>
+
+<body>
+    <a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+
+    <header class="border-bottom py-3">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <a href="./index.html" class="logo d-flex align-items-center gap-2 text-decoration-none">
+                <picture>
+                    <source type="image/webp" srcset="../media/images/logo-nexus-44.webp 1x, ../media/images/logo-nexus-88.webp 2x" sizes="44px">
+                    <img src="../media/images/logo-nexus-44.png" srcset="../media/images/logo-nexus-44.png 1x, ../media/images/logo-nexus-88.png 2x" sizes="44px" alt="Logo de Nexus" width="44" height="44" class="logo-img" loading="eager" decoding="async">
+                </picture>
+                <span class="h4 mb-0 fw-semibold text-body">Nexus</span>
+            </a>
+            <button id="theme-toggle" class="btn btn-outline-secondary btn-sm theme-toggle" type="button" aria-pressed="true" aria-label="Cambiar tema claro/oscuro">Tema</button>
+            <nav aria-label="Navegación principal">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./biblioteca.html">Biblioteca</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./descubrir.html">Descubrir</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./perfil.html">Perfil</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="./login.html">Acceder</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-5">
+                    <div class="card auth-card shadow-sm">
+                        <div class="card-body p-4 p-sm-5">
+                            <h1 class="h3 mb-1 text-center">Bienvenido a Nexus</h1>
+                            <p class="text-body-secondary text-center mb-4">Accede a tu biblioteca o crea una cuenta nueva.</p>
+
+                            <ul class="nav nav-pills nav-fill mb-4" role="tablist" aria-label="Acceso a Nexus">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="tab-login" data-bs-toggle="tab" data-bs-target="#panel-login" type="button" role="tab" aria-controls="panel-login" aria-selected="true">Iniciar sesión</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="tab-register" data-bs-toggle="tab" data-bs-target="#panel-register" type="button" role="tab" aria-controls="panel-register" aria-selected="false">Registrarse</button>
+                                </li>
+                            </ul>
+
+                            <div class="tab-content">
+                                <div class="tab-pane fade show active" id="panel-login" role="tabpanel" aria-labelledby="tab-login" tabindex="0">
+                                    <form class="auth-form" id="form-login" novalidate>
+                                        <div class="mb-3">
+                                            <label for="login-email" class="form-label">Dirección de correo electrónico</label>
+                                            <input type="email" class="form-control" id="login-email" name="email" placeholder="jugador@ejemplo.com" autocomplete="email" required>
+                                            <div class="invalid-feedback">Introduce un correo electrónico válido.</div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="login-password" class="form-label">Contraseña</label>
+                                            <input type="password" class="form-control" id="login-password" name="password" placeholder="••••••••" autocomplete="current-password" minlength="6" required>
+                                            <div class="invalid-feedback">Introduce una contraseña de al menos 6 caracteres.</div>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary w-100">Entrar</button>
+                                    </form>
+                                </div>
+
+                                <div class="tab-pane fade" id="panel-register" role="tabpanel" aria-labelledby="tab-register" tabindex="0">
+                                    <form class="auth-form" id="form-register" novalidate>
+                                        <div class="mb-3">
+                                            <label for="register-email" class="form-label">Dirección de correo electrónico</label>
+                                            <input type="email" class="form-control" id="register-email" name="email" placeholder="jugador@ejemplo.com" autocomplete="email" required>
+                                            <div class="invalid-feedback">Introduce un correo electrónico válido.</div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="register-password" class="form-label">Contraseña</label>
+                                            <input type="password" class="form-control" id="register-password" name="password" placeholder="••••••••" autocomplete="new-password" minlength="6" required>
+                                            <div class="invalid-feedback">La contraseña debe tener al menos 6 caracteres.</div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="register-confirm" class="form-label">Confirmar contraseña</label>
+                                            <input type="password" class="form-control" id="register-confirm" name="confirm" placeholder="••••••••" autocomplete="new-password" minlength="6" required>
+                                            <div class="invalid-feedback">Las contraseñas deben coincidir.</div>
+                                        </div>
+                                        <div class="mb-4">
+                                            <label for="register-country" class="form-label">País de residencia</label>
+                                            <select class="form-select" id="register-country" name="country" required>
+                                                <option value="" selected disabled>Selecciona tu país</option>
+                                                <option value="AR">Argentina</option>
+                                                <option value="BO">Bolivia</option>
+                                                <option value="CL">Chile</option>
+                                                <option value="CO">Colombia</option>
+                                                <option value="CR">Costa Rica</option>
+                                                <option value="CU">Cuba</option>
+                                                <option value="DO">República Dominicana</option>
+                                                <option value="EC">Ecuador</option>
+                                                <option value="ES">España</option>
+                                                <option value="GT">Guatemala</option>
+                                                <option value="HN">Honduras</option>
+                                                <option value="MX">México</option>
+                                                <option value="NI">Nicaragua</option>
+                                                <option value="PA">Panamá</option>
+                                                <option value="PE">Perú</option>
+                                                <option value="PR">Puerto Rico</option>
+                                                <option value="PY">Paraguay</option>
+                                                <option value="SV">El Salvador</option>
+                                                <option value="UY">Uruguay</option>
+                                                <option value="VE">Venezuela</option>
+                                                <option value="OTHER">Otro</option>
+                                            </select>
+                                            <div class="invalid-feedback">Selecciona tu país de residencia.</div>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary w-100">Crear cuenta</button>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <div class="alert alert-success mt-4 mb-0 d-none" id="auth-success" role="status" aria-live="polite"></div>
+
+                            <div class="mt-4 border-top pt-3">
+                                <h2 class="h6 mb-2">Música de acceso</h2>
+                                <audio class="media-player w-100" controls preload="metadata">
+                                    <source src="../media/audio/login.ogg" type="audio/ogg">
+                                    <source src="../media/audio/login.mp3" type="audio/mpeg">
+                                    Tu navegador no admite el elemento <code>audio</code>. Puedes
+                                    <a href="../media/audio/login.mp3">descargar el audio en MP3</a>.
+                                </audio>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-top mt-5 py-4">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; 2026 Nexus. Juega, valora, comparte.</p>
+            <nav aria-label="Enlaces del pie">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="./biblioteca.html">Biblioteca</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./descubrir.html">Descubrir</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./perfil.html">Perfil</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="./login.html">Acceder</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js" defer></script>
+</body>
+
+</html>
